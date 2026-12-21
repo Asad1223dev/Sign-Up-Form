@@ -11,21 +11,108 @@ body
 {
     display: flex;
     flex-direction: row;
-    background-color: #0F172A;
+    background-color: #16202A;
+    
 }
 h1
 {
-    color: white;
+    color: #F8FAFC;
     font-size: 45px;
+    padding: 90px  0 0 0;
 }
-.box
+.box{
+    padding-left: 50px;
+}
+label{
+    font-size: 25px;
+    color: #94A3B8;
+    margin: 10px 20px;
+}
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"]
 {
-    padding: 90px 90px;
+    background-color: #ffffff;
+    border-radius: 4px;
+    border: 2px solid #334155;
+    color:  #0f172a;
+    padding: 6px ;
+    font-size: 16px;
 }
-.line
+input[type="email"]
 {
-    color: white;
+    margin-left: 51px;
 }
-button{
+input[type="password"]
+{
+    margin-left: 12px;
+}
+.line.second
+{
+    margin-top: 50px;
+}
+.line.three
+{
+    margin-top: 50px;
+}
+input[type="tel"]
+{
+    margin-left: 47px;
+}
+input[id="last-name"]
+{
+    margin-left: 93px;
+}
+fieldset label
+{
+    font-size: 15px;
+}
+.last
+{
+    margin:50px 0 50px 20px;
+    padding: 3px;
+    width: 100%;
+    max-width: 362px;
+}
+button
+{
+    background-color: #10B981;
     color: white;
+    padding: 12px 0 12px 0;
+    width: 100%;
+    max-width: 150px;
+    font-size: 20px;
+    border-radius: 8px;
+}
+button[type="submit"]
+{
+    margin:0 50px 0 25px;
+}
+input:user-invalid
+{
+    border: 2px solid red;
+}
+input:user-valid
+{
+    border: 2px solid green;
+}
+.end{
+    color: #94A3B8;
+    margin:30px 0 0 23px;
+}
+input:focus
+{
+    box-shadow: 10px 0 20px rgba(255, 255, 255, 0.5);
+    border: 2px solid #d3d3d3;
+}
+button:hover
+{
+    transform: translateY(-3px);
+    border: 2px solid rgb(10, 228, 10);
+    cursor: pointer;
+}
+img{
+    width: 640px;
+    height: 690px;
 }
